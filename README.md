@@ -12,7 +12,7 @@
 
 <p align="center">$\color{#e64132}{\textsf{ May/Mankira }}$
 
-<p align="center">$\color{#e64132}{\textsf{ 16yo she/they entp || art student || unlabeled}}$ 
+<p align="center">$\color{#e64132}{\textsf{ 16yo she/they entp || art student }}$ 
 <p align="center">$\color{#e64132}{\textsf{ check out strawpage for more info!}}$ 
 
 <p align="center">$\color{#e64132}{\textsf{ No. 1 moonrot shipper btw gng }}$ 
